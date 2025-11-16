@@ -1,0 +1,2 @@
+# mathex
+Evaluate mathematical expressions
